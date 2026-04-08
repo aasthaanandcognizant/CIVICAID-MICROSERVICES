@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="EurekaServer" />
+        <module name="Report" />
+      </profile>
+      <profile name="Annotation profile for Report" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.44/lombok-1.18.44.jar" />
+        </processorPath>
+        <module name="ProgramAndScheme" />
+        <module name="DisbursementAndPaymentService" />
+        <module name="ApplicationAndEligibility" />
+        <module name="RegistrationAndManagement" />
+        <module name="ComplianceAndAuditService" />
+        <module name="Notification" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ApplicationAndEligibility" options="-parameters" />
+      <module name="ComplianceAndAuditService" options="-parameters" />
+      <module name="DisbursementAndPaymentService" options="-parameters" />
+      <module name="EurekaServer" options="-parameters" />
+      <module name="Notification" options="-parameters" />
+      <module name="ProgramAndScheme" options="-parameters" />
+      <module name="RegistrationAndManagement" options="-parameters" />
+      <module name="Report" options="-parameters" />
+    </option>
+  </component>
+</project>
